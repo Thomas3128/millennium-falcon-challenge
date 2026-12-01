@@ -1,6 +1,6 @@
 # Millennium Falcon Challenge
 
-My solution to the Dataiku developer technical test: compute the odds that the Millennium
+My solution to the Millennium Falcon Challenge: compute the odds that the Millennium
 Falcon reaches Endor before the Death Star destroys it.
 
 ## Content
